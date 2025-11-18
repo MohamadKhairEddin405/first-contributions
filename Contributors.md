@@ -13,6 +13,7 @@
 - [Steve Harper](https://github.com/sjharper79)
 - [zaka](https://github.com/oraichezakariyae)
 - [Md Najrul Ansari](https://github.com/najru01)
+- [Tyrell Norford] (https://github.com/Tymaster1)
 - Knowledge Benjamin
 - [Ishika Gupta](https://github.com/Ishika-guptaa25)
 - [Aswanth KT](https://github.com/aswanth-kt)
@@ -20,6 +21,7 @@
 - [Debashis Kar](https://github.com/deba012)
 - [Pratik Navghare] (https://github.com/navghare-pratik)
 - [Jatin Yadav] (https://github.com/jatin-yadav-sekwal)
+- [Oolazile] (https://github.com/Oolazile)
 - Rishabdev Panchal (https://github.com/rdp2x)
 - [Varshini](https://github.com/Varshini131)
 - [Uros Velickovic](https://github.com/UrosVel97)
